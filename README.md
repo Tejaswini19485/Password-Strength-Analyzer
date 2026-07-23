@@ -1,3 +1,4 @@
+
 # Password Strength Analyzer
 
 ## Project Description
@@ -70,3 +71,7 @@ Strong Password
 ## Conclusion
 
 The Password Strength Analyzer helps users understand password security and create stronger passwords by providing real-time feedback.
+=======
+# Password-Strength-Analyzer
+A Python GUI application that analyzes password strength and provides security recommendations.
+
